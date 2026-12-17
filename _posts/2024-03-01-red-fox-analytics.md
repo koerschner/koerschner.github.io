@@ -1,6 +1,6 @@
 ## Red Fox Analytics: Rebuilding a Data Company's Infrastructure from the Ground Up
 
-<img src="/assets/images/red-fox-team.jpeg" alt="The Red Fox Analytics team: Matt Mohorn (CTO), Chris Mauzé (CEO), Nathan Koerschner, and Amer Tadmori (COO)" style="width: 100%; max-width: 600px; border-radius: 8px; margin-bottom: 20px;">
+<img src="https://koerschner.com/assets/images/red-fox-team.jpeg" alt="The Red Fox Analytics team: Matt Mohorn (CTO), Chris Mauzé (CEO), Nathan Koerschner, and Amer Tadmori (COO)" style="width: 100%; max-width: 600px; border-radius: 8px; margin-bottom: 20px;">
 <p style="font-size: 0.85em; color: #666; margin-top: -15px; margin-bottom: 30px;">Left to right: Matt Mohorn (CTO), Chris Mauzé (Founder & CEO), myself, and Amer Tadmori (COO)</p>
 
 When I joined Red Fox Analytics in 2022, the company had just crossed $1M in revenue, but the data infrastructure behind the product was held together with duct tape. The same logical pipelines existed in multiple places across GUI-based tools like Alteryx, Talend, and Tableau Prep, with no single source of truth and no scalable way to make changes. My job was to consolidate everything into code without breaking anything for live clients.

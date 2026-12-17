@@ -1,6 +1,6 @@
 ## nicequestions.com
 
-<img src="/assets/images/nicequestions-screenshot.png" alt="The nicequestions.com homepage showing a masonry grid of beautiful photographs, each paired with a thoughtful question" style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+<img src="https://koerschner.com/assets/images/nicequestions-screenshot.png" alt="The nicequestions.com homepage showing a masonry grid of beautiful photographs, each paired with a thoughtful question" style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
 <p style="font-size: 0.85em; color: #666; margin-top: -15px; margin-bottom: 30px;">The homepage: a masonry grid of community-submitted questions paired with curated photography</p>
 
 [nicequestions.com](https://nicequestions.com) is a community-driven site where anyone can submit a thoughtful question. Each question gets paired with a photograph and displayed in a browsable masonry grid. Questions are organized into categories like "For Crossroads," "For Loved Ones," "Making Friends," "Big Questions," "For A Gathering," and "Meet Yourself."

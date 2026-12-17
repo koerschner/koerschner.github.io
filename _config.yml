@@ -1,4 +1,6 @@
 title: "Nathan Koerschner"
+# Post dates mean Austin days; keeps imported Substack dates from slipping a day in US time zones.
+timezone: America/Chicago
 author: "Nathan Koerschner"
 
 # Email / Social media user names used by the minima theme:
@@ -23,6 +25,10 @@ google_analytics: G-MVCRTHJ817
 theme: "minima"
 
 rss: rss
+
+# Put every post in feed.xml (jekyll-feed defaults to 10) so Substack's importer sees all of them.
+feed:
+  posts_limit: 1000
 
 kramdown:
   syntax_highlighter_opts:
