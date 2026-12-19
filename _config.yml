@@ -29,7 +29,7 @@ permalink: /:year/:month/:day/:title
 
 # Writing lives on Substack. _data/writing.json is its post list, refreshed by
 # .github/workflows/substack.yml; old post URLs in _posts redirect there.
-substack: https://koerschner.substack.com
+substack: https://writing.koerschner.com
 header_pages:
   - archive.md
 
