@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Read the post list from the Substack RSS feed
         run: |
-          curl -fsSL https://koerschner.substack.com/feed -o "$RUNNER_TEMP/feed.xml"
+          curl -fsSL -A "Mozilla/5.0 (compatible; koerschner.com feed sync)" https://koerschner.substack.com/feed -o "$RUNNER_TEMP/feed.xml"
           python3 - "$RUNNER_TEMP/feed.xml" <<'PY'
           import json, sys, xml.etree.ElementTree as ET
           from email.utils import parsedate_to_datetime
