@@ -1,3 +1,6 @@
+---
+date: 2025-11-26 12:00:00 -0600
+---
 # Re-wrap Ideas
 
 I once saw someone say to convey ideas rather than quote them. If you understand something, it becomes yours—you can share it in your own terms.

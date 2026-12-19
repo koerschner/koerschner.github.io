@@ -1,3 +1,6 @@
+---
+date: 2026-12-09 12:00:00 -0600
+---
 # How to naturally remember what you read
 
 1. Read for-purpose

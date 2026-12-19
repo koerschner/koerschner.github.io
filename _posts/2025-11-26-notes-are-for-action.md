@@ -1,3 +1,6 @@
+---
+date: 2025-11-26 12:00:00 -0600
+---
 # Notes Are for Action
 
 Status: jotting this down quickly so I can clear it off my plate (to refine later)

@@ -26,6 +26,9 @@ theme: "minima"
 
 rss: rss
 
+# No .html in post links, so Substack's importer makes clean slugs. GitHub Pages still serves the old .html URLs.
+permalink: /:year/:month/:day/:title
+
 # Put every post in feed.xml (jekyll-feed defaults to 10) so Substack's importer sees all of them.
 feed:
   posts_limit: 1000

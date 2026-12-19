@@ -1,3 +1,6 @@
+---
+date: 2021-10-08 12:00:00 -0600
+---
 ## Project: Mosaic Math
 
 ![MosaicMath Hero](https://koerschner.com/assets/images/2021-10-08-mosaic-math-hero.png)

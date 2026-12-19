@@ -1,3 +1,6 @@
+---
+date: 2025-11-01 12:00:00 -0600
+---
 ## Setting up a Blog
 
 Today (in the past 10 minutes) I setup this blog. I've been wanting to have a bit more of an outlet for various tidbits I think others would find helpful.

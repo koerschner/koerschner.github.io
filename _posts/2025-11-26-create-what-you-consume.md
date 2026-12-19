@@ -1,3 +1,6 @@
+---
+date: 2025-11-26 12:00:00 -0600
+---
 # Create What You Consume
 
 A simple idea is to produce what you enjoy consuming. I don’t have a big theory behind it. It just feels like a way to keep things in balance.

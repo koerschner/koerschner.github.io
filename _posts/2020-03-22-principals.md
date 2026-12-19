@@ -1,3 +1,6 @@
+---
+date: 2020-03-22 12:00:00 -0600
+---
 ## Principals
 
 Stated as advice for myself, these are principals that I stand by. To put them here and not follow-through on them would be embarrasing, wouldn't it?

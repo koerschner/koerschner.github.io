@@ -1,3 +1,6 @@
+---
+date: 2026-02-09 12:00:00 -0600
+---
 ## nicequestions.com
 
 <img src="https://koerschner.com/assets/images/nicequestions-screenshot.png" alt="The nicequestions.com homepage showing a masonry grid of beautiful photographs, each paired with a thoughtful question" style="width: 100%; border-radius: 8px; margin-bottom: 20px;">

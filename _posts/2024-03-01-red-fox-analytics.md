@@ -1,3 +1,6 @@
+---
+date: 2024-03-01 12:00:00 -0600
+---
 ## Red Fox Analytics: Rebuilding a Data Company's Infrastructure from the Ground Up
 
 <img src="https://koerschner.com/assets/images/red-fox-team.jpeg" alt="The Red Fox Analytics team: Matt Mohorn (CTO), Chris Mauzé (CEO), Nathan Koerschner, and Amer Tadmori (COO)" style="width: 100%; max-width: 600px; border-radius: 8px; margin-bottom: 20px;">

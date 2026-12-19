@@ -1,3 +1,6 @@
+---
+date: 2022-02-15 12:00:00 -0600
+---
 ## Colony Graph Scraper and ETL
 
 A pipeline for scraping data from the Colony DAO platform and ingesting it to the chainverse graphQL database.
