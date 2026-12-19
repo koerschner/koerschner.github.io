@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- comment -%} Minima's home layout, but the post list is Nathan's Substack (_data/writing.json). {%- endcomment -%}
+<div class="home">
+  {{ content }}
+
+  <h2 class="post-list-heading">Writing</h2>
+  <p class="subscribe">I write at <a href="{{ site.substack }}">{{ site.substack | remove: "https://" }}</a>. Subscribe to get new posts by email:</p>
+  <iframe class="substack-embed" src="{{ site.substack }}/embed" title="Subscribe to Nathan Koerschner on Substack" frameborder="0" scrolling="no"></iframe>
+  <ul class="post-list">
+    {%- for post in site.data.writing -%}
+    <li>
+      <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+      <h3><a class="post-link" href="{{ post.url }}">{{ post.title | escape }}</a></h3>
+    </li>
+    {%- endfor -%}
+  </ul>
+  {%- comment -%} Substack's feed holds the newest 20 posts. {%- endcomment -%}
+  {%- if site.data.writing.size >= 20 -%}
+  <p class="subscribe"><a href="{{ site.substack }}/archive">All posts &rarr;</a></p>
+  {%- endif -%}
+</div>

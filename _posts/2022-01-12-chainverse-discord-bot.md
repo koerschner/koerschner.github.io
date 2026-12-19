@@ -1,8 +1,5 @@
 ---
 date: 2022-01-12 12:00:00 -0600
+title: "The Chainverse Discord Bot"
+redirect_to: https://koerschner.substack.com/p/chainverse-discord-bot
 ---
-## The Chainverse Discord Bot
-
-The Chainverse Discord Bot collects data from communities to ingest into the Chainverse. Built during my product residency with Diamond DAO.
-
-[View on GitHub](https://github.com/DiamondDAO/discord-bot)

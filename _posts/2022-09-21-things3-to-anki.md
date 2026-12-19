@@ -1,8 +1,5 @@
 ---
 date: 2022-09-21 12:00:00 -0600
+title: "Things 3 to Anki"
+redirect_to: https://koerschner.substack.com/p/things3-to-anki
 ---
-## Things 3 to Anki
-
-A tool to export differentiated Things 3 'tasks' as Anki flashcards. Includes smart "clozeing" (no need to type each "c1::", only need to wrap fields in double brackets).
-
-[View on GitHub](https://github.com/nathankoerschner/things3toanki)

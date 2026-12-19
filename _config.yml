@@ -24,22 +24,22 @@ google_analytics: G-MVCRTHJ817
 #########################################################################################
 theme: "minima"
 
-rss: rss
-
 # No .html in post links, so Substack's importer makes clean slugs. GitHub Pages still serves the old .html URLs.
 permalink: /:year/:month/:day/:title
 
-# Put every post in feed.xml (jekyll-feed defaults to 10) so Substack's importer sees all of them.
-feed:
-  posts_limit: 1000
+# Writing lives on Substack. _data/writing.json is its post list, refreshed by
+# .github/workflows/substack.yml; old post URLs in _posts redirect there.
+substack: https://koerschner.substack.com
+header_pages:
+  - archive.md
 
 kramdown:
   syntax_highlighter_opts:
     disable: true
     
 plugins:
-  - jekyll-feed
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 titles_from_headings:
   strip_title: true
@@ -51,3 +51,4 @@ defaults:
       type: post
     values:
       tags: Other
+      sitemap: false

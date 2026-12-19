@@ -1,8 +1,5 @@
 ---
 date: 2022-02-15 12:00:00 -0600
+title: "Colony Graph Scraper and ETL"
+redirect_to: https://koerschner.substack.com/p/colony-graph-scraper
 ---
-## Colony Graph Scraper and ETL
-
-A pipeline for scraping data from the Colony DAO platform and ingesting it to the chainverse graphQL database.
-
-[View on GitHub](https://github.com/nathankoerschner/ColonyGraphETL)
