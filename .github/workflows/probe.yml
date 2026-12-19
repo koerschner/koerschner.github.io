@@ -1,0 +1,11 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15"
+          for u in https://koerschner.substack.com/feed https://koerschner.substack.com/api/v1/archive?sort=new\&limit=20 https://substack.com/api/v1/profile/posts?profile_user_id=1 https://koerschner.substack.com/sitemap.xml https://writing.koerschner.com/feed; do
+            echo "$u bare=$(curl -s -o /dev/null -w '%{http_code}' $u) ua=$(curl -s -o /dev/null -w '%{http_code}' -A "$UA" -H 'Accept: application/rss+xml,text/html' $u)"
+          done
