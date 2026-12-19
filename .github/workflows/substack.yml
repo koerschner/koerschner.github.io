@@ -1,6 +1,6 @@
 # Keeps koerschner.com's post list in step with Substack (writing.koerschner.com).
 # Substack has no publish webhook, so this polls hourly. It commits _data/writing.json
-# only when the list changes, then asks GitHub Pages to rebuild.
+# only when the list changes; that push rebuilds GitHub Pages.
 name: Sync Substack posts
 on:
   schedule:
@@ -8,13 +8,12 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pages: write
 concurrency: substack-sync
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Read the post list from the Substack RSS feed
         run: |
           curl -fsSL https://writing.koerschner.com/feed -o "$RUNNER_TEMP/feed.xml"
@@ -29,8 +28,6 @@ jobs:
           json.dump(posts, open("_data/writing.json", "w"), indent=1, ensure_ascii=False)
           PY
       - name: Commit and rebuild if the list changed
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -43,4 +40,3 @@ jobs:
             git commit -m "Writing: sync post list from Substack"
           fi
           git push
-          gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent
