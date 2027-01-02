@@ -39,20 +39,12 @@
   .act.pri { background:var(--fg); color:var(--bg); font-weight:600; }
   .act svg { width:17px; height:17px; flex:none; }
   .meta { color:var(--dim); font-size:13px; margin:12px 0 0; }
-  ol { list-style:none; margin:64px 0 0; padding:0; counter-reset:n; }
-  li { counter-increment:n; margin:0 0 56px; }
-  h2 { font-size:19px; font-weight:600; letter-spacing:-.01em; margin:0 0 2px; }
-  h2:before { content:counter(n); color:var(--dim); font-weight:400; margin-right:12px; font-variant-numeric:tabular-nums; }
-  li p { color:var(--dim); font-size:15px; margin:0 0 16px 23px; }
-  code { font:13px ui-monospace, Menlo, monospace; color:var(--fg); white-space:nowrap; }
   .shot { display:block; width:100%; height:auto; border:1px solid var(--faint); border-radius:12px; }
   .demo { margin-top:40px; background:#fbfbfa; }
-  footer { border-top:1px solid var(--line); padding-top:16px; color:var(--dim); font-size:13px; }
-  footer a { text-decoration:underline; text-decoration-color:var(--faint); text-underline-offset:3px; }
   @media (max-width:700px) {
     .in { padding:36px 18px 40px; } h1 { font-size:30px; } .lead { font-size:17px; }
     .act { flex:1 1 auto; justify-content:center; height:48px; border-radius:14px; font-size:16px; }
-    ol { margin-top:44px; } li { margin-bottom:40px; } .shot { border-radius:8px; }
+    .shot { border-radius:8px; }
   }
 </style>
 </head>
@@ -72,35 +64,6 @@
   <video class="shot demo" controls playsinline preload="metadata" poster="demo-poster.jpg" width="1920" height="1080" aria-label="A 33-second demo: a crowd of contacts, a circle drawn round a few, then the app texting four people and deleting four.">
     <source src="demo.mp4" type="video/mp4">
   </video>
-
-  <ol>
-    <li>
-      <h2>Merge duplicates</h2>
-      <p>Cards for the same person become one, with every number and email.</p>
-      <picture>
-        <source srcset="merge-light.jpg" media="(prefers-color-scheme: light)">
-        <img class="shot" src="merge-dark.jpg" width="1800" height="1020" alt="The Duplicates page: pairs of cards for the same person, what each pair becomes after merging, and Merge, Skip and Merge all buttons.">
-      </picture>
-    </li>
-    <li>
-      <h2>Keep, text or delete</h2>
-      <p>Each contact comes with your last messages. Decisions are saved to <code>contact-decisions-yyyymmdd.csv</code>.</p>
-      <picture>
-        <source srcset="card-light.jpg" media="(prefers-color-scheme: light)">
-        <img class="shot" src="card-dark.jpg" width="1800" height="1160" loading="lazy" alt="One contact's card: the name, when you last talked, the last few messages, a text ready to send, and the keys for keep, text and delete.">
-      </picture>
-    </li>
-    <li>
-      <h2>Send and delete</h2>
-      <p>Texts go out through Messages. Deleted contacts are saved to <code>old-contacts-yyyymmdd.csv</code> first.</p>
-      <picture>
-        <source srcset="recap-light.jpg" media="(prefers-color-scheme: light)">
-        <img class="shot" src="recap-dark.jpg" width="1800" height="788" loading="lazy" alt="The recap: Send messages, Export contacts to delete and Delete contacts buttons above the list of messages to send.">
-      </picture>
-    </li>
-  </ol>
-
-  <footer><a href="https://koerschner.com/">Nathan Koerschner</a></footer>
 </div>
 </body>
 </html>
